@@ -5,7 +5,7 @@ layout: default
 
 # Conditions Générales d'Utilisation (CGU) — ComoDelivery
 
-**Dernière mise à jour : 23 septembre 2026**
+**Dernière mise à jour : 29 novembre 2026**
 
 Bienvenue sur ComoDelivery. Ces Conditions Générales d'Utilisation (« CGU ») régissent votre accès et votre utilisation de l'application mobile ComoDelivery (« le Service »). En créant un compte ou en utilisant le Service, vous acceptez sans réserve les présentes CGU.
 
@@ -61,6 +61,8 @@ Si un problème survient (commande non reçue, plat erroné, plat froid, etc.) :
 ## 6. Espace restaurateur et livreur
 
 L'inscription comme restaurateur ou livreur partenaire est soumise à validation manuelle de notre équipe (24-48h après dépôt du dossier). Les restaurants fournissent leurs repas à ComoDelivery selon un contrat de fourniture, et les livreurs interviennent selon un contrat de prestation, signés lors de la validation. Aucun abonnement ni frais n'est demandé aux partenaires.
+
+**Alcool interdit.** La vente d'alcool est interdite sur ComoDelivery. Aucun restaurant partenaire ne peut proposer de boisson alcoolisée (bière, vin, spiritueux, cocktail alcoolisé, etc.) ni de plat préparé avec de l'alcool (rhum, vin, liqueur, etc.). Un article qui en mentionne est refusé automatiquement par l'application. Un manquement peut entraîner le retrait de l'article et la suspension du compte partenaire.
 
 ## 7. Propriété intellectuelle
 

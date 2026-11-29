@@ -5,7 +5,7 @@ layout: default
 
 # Conditions Générales de Vente (CGV) — ComoDelivery
 
-**Dernière mise à jour : 5 novembre 2026**
+**Dernière mise à jour : 29 novembre 2026**
 
 Les présentes Conditions Générales de Vente régissent les commandes passées sur l'application ComoDelivery. Elles complètent les [CGU](/cgu/) et la [Politique de confidentialité](/privacy/).
 
@@ -24,6 +24,9 @@ Les repas sont préparés par des **restaurants partenaires** établis aux Comor
 
 ### Repas
 Chaque repas est préparé à la commande par le restaurant partenaire indiqué sur sa fiche, conformément à la description et aux options affichées. Les photos sont indicatives. Pour toute question sur la composition d'un plat ou les allergènes, contactez-nous avant de commander.
+
+### Alcool
+ComoDelivery ne vend pas d'alcool : aucune boisson alcoolisée ni aucun plat préparé avec de l'alcool n'est proposé sur l'application.
 
 ### Livraison
 La livraison est assurée par des **livreurs partenaires** indépendants, dans la zone de livraison propre à chaque restaurant. Votre adresse est vérifiée au moment de la commande : si elle se trouve hors zone, la commande n'est pas possible.
