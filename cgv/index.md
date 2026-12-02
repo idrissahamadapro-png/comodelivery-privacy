@@ -5,7 +5,7 @@ layout: default
 
 # Conditions Générales de Vente (CGV) — ComoDelivery
 
-**Dernière mise à jour : 29 novembre 2026**
+**Dernière mise à jour : 2 décembre 2026**
 
 Les présentes Conditions Générales de Vente régissent les commandes passées sur l'application ComoDelivery. Elles complètent les [CGU](/cgu/) et la [Politique de confidentialité](/privacy/).
 
@@ -47,7 +47,7 @@ Le paiement est débité **en euros**, sur la base de 1 € = 492 KMF (parité f
 ### Débit à la livraison
 - À la validation de votre commande, votre carte est **autorisée** (montant réservé) mais **pas débitée**.
 - Le débit intervient **uniquement une fois la commande livrée**.
-- Si la commande est annulée avant livraison, l'autorisation est libérée : **aucun montant n'est prélevé**.
+- Si la commande est annulée avant livraison, l'autorisation est libérée : **aucun montant n'est prélevé**, sauf si vous êtes absent ou injoignable à la livraison (voir l'article 4).
 
 ### Codes promo
 Les codes promo sont valables selon les conditions affichées : date d'expiration, montant minimum de commande, nombre d'utilisations, cumul éventuel.
@@ -77,6 +77,12 @@ Si un livreur n'a pas récupéré la commande 20 minutes après qu'elle est prê
 
 ### Réception
 À la livraison, le livreur vous demande le **code de remise** affiché dans l'application. Vous devez être joignable au numéro indiqué pendant la livraison.
+
+### Imprévu pendant la livraison
+Si un incident empêche le livreur de terminer la course (accident, vol, panne…), ComoDelivery vous prévient dans l'application et confie si possible la commande à un autre livreur. Si elle ne peut pas être livrée, la commande est annulée et **vous ne payez rien** : l'autorisation sur votre carte est libérée sans aucun prélèvement.
+
+### Absence ou numéro injoignable
+Le livreur vous attend au moins **10 minutes** à l'adresse indiquée et vous appelle au moins deux fois. Si vous restez absent ou injoignable, la commande peut être annulée. Le repas ayant été préparé et transporté pour vous, ComoDelivery peut alors **débiter tout ou partie du montant de la commande**. Si vous pensez que cette décision est une erreur (par exemple, le livreur ne s'est pas présenté), signalez-le depuis votre reçu dans les 24 heures : nous étudions votre demande et vous remboursons si elle est fondée.
 
 ### Commandes à emporter
 Chez les restaurants qui le proposent, vous pouvez récupérer votre commande au comptoir au lieu de vous la faire livrer. Vous êtes prévenu dès qu'elle est prête, et vous montrez au restaurant le **code de retrait** affiché dans l'application.

@@ -5,7 +5,7 @@ layout: default
 
 # Conditions Générales d'Utilisation (CGU) — ComoDelivery
 
-**Dernière mise à jour : 29 novembre 2026**
+**Dernière mise à jour : 2 décembre 2026**
 
 Bienvenue sur ComoDelivery. Ces Conditions Générales d'Utilisation (« CGU ») régissent votre accès et votre utilisation de l'application mobile ComoDelivery (« le Service »). En créant un compte ou en utilisant le Service, vous acceptez sans réserve les présentes CGU.
 
@@ -47,8 +47,9 @@ ComoDelivery se réserve le droit de suspendre ou résilier tout compte violant 
 - Une commande passée vaut **engagement de paiement**.
 - Le paiement par carte est **autorisé** au moment du checkout via Stripe. Il n'est **débité qu'à la livraison**.
 - En cas d'annulation avant livraison (par le restaurant, faute de livreur disponible ou par annulation automatique), le paiement est **automatiquement libéré** : aucun débit sur votre compte.
-- Le délai de livraison annoncé (30 minutes en moyenne) est indicatif et dépend de facteurs externes (trafic, météo, charge de la cuisine).
-- Vous devez être joignable au numéro fourni pendant la livraison.
+- Le délai de livraison annoncé est indicatif et dépend de facteurs externes (trafic, météo, charge de la cuisine).
+- Vous devez être joignable au numéro fourni pendant la livraison. Si vous êtes absent ou injoignable, la commande peut être annulée et tout ou partie de son montant débité (voir les [CGV](/cgv/)).
+- Si un incident (accident, vol, panne) empêche le livreur de terminer la course et que la commande ne peut pas être confiée à un autre livreur, elle est annulée sans aucun débit.
 
 ## 5. Litiges et remboursements
 
